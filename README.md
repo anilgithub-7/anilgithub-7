@@ -28,6 +28,11 @@ that reverse, and tests that fail for real reasons.
 
 ### Selected work
 
+- **[archivist](https://github.com/anilgithub-7/archivist)** — a self-hosted
+  document notebook. Ask questions about your own PDFs and get answers cited to
+  the page. Hybrid retrieval (FAISS + BM25 + TF-IDF fused with reciprocal rank
+  fusion), PASETO auth with refresh-token reuse detection, Celery ingestion,
+  182 tests.
 - **[qwen3-quantization](https://github.com/anilgithub-7/qwen3-quantization)**
   — Qwen3-0.6B to 4-bit on a CPU-only machine: 68% smaller, 3.3x faster
   generation, at an 11% perplexity cost. Both pipelines documented end to end.
