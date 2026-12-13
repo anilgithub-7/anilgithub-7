@@ -42,8 +42,9 @@ that reverse, and tests that fail for real reasons.
   disease diagnosis: a finetuned CNN with a vision-language model as fallback
   for cases it has not seen.
 - **[realtime-eyemate](https://github.com/anilgithub-7/realtime-eyemate)** —
-  React Native app that detects objects in a live camera stream with YOLOv8 and
-  speaks them aloud, for the visually impaired.
+  assistive object detection with spoken output: a FastAPI service that runs
+  YOLOv8 on an uploaded image and speaks the labels aloud, with an Expo client.
+  The backend works; the React Native app is still incomplete.
 - **[stock-prediction-lstm](https://github.com/anilgithub-7/stock-prediction-lstm)**
   — LSTM price prediction with engineered technical indicators; RMSE under 8
   over five years of AAPL data.
