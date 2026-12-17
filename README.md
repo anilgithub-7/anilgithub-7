@@ -13,8 +13,7 @@ and Redis.
 B.E. Electronics and Communication Engineering, Kathford International College
 of Engineering (2022).
 
-**Open to remote roles worldwide and to relocation with visa sponsorship
-(EU, Singapore).**
+
 
 ### Published packages
 
